@@ -2,8 +2,8 @@
 
 A one-line Yelp-style review of an owner's spending habits, written in the
 tired first-person voice of the wallet that has to carry the receipts:
-a 2:04 a.m. impulse buy, a meditation subscription slept through since
-February, and a fond, put-upon sign-off.
+a 2:04 a.m. impulse buy of LED socks, a Calm subscription slept through
+since February, and a fond, put-upon sign-off — two stars, no refund.
 
 The program (`main.ts`) is deterministic and dependency-free. It writes the
 single review line (185 characters) to `entry.txt` in
